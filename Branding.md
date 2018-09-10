@@ -1,12 +1,13 @@
 
-color palette - green, brown, blue 
-yellow FFF44F, green #9ACD32, light green #C5E384
+Blue Red
+Deep Red: #b11a21 – In an overlay, juxtaposed against flat blue, the photographic background gives depth.
 
-alternative: 
-yellow #F4F7AB, green #209B74, light green / blue #74DCBB
+Lighter Red: #e0474c – The smiling face coming through the red, makes it feel striking.
 
-alternative: 
-pastel light green #ABE188 light yellow #F7EF99 
+Blue Beans: #7acfd6 – The flat blue provides contrast to the photo behind the red. 
+
+Light Classy Grey: #f1f0ee – Simple light grey is used to provide depth behind a later photographic section, with white below.
+Found on Website Inspiration by Mind Sparkle Mag
 
 Font: TBD sans-serif - fun & functional 
 **make sure it's supported by all common browswers 
